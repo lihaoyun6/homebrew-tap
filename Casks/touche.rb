@@ -1,6 +1,6 @@
 cask "touche" do
   version "0.1.0"
-  sha256 "3cddb9e06af9bea987a5e44c21c7eb91592914f7890e22d3a02c7449a3e51dad"
+  sha256 "bdee8f0ec6fb0847dcaa2de0b85c47b4184a1adff8d26fbffbfba64f8c045e7e"
 
   url "https://github.com/lihaoyun6/Touche/releases/download/#{version}/Touche_v#{version}.dmg"
   name "Touche"
